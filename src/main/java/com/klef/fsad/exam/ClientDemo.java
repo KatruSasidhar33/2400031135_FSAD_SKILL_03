@@ -50,7 +50,6 @@ public class ClientDemo {
         query.setParameter("name", newName);
         query.setParameter("status", newStatus);
         query.setParameter("id", id);
-        int rows = q.executeUpdate();
 
         int rows = query.executeUpdate();
 
